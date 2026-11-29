@@ -219,6 +219,44 @@ I enjoy building projects, learning new technologies, and exploring software dev
 
 ---
 
+# 🛍️ ShopGenius AI
+
+> An AI-powered e-commerce platform that provides a smart and seamless online shopping experience, allowing customers to explore products, manage their carts, place orders, and get personalized shopping assistance while administrators manage products, orders, and store activities.
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![Gemini AI](https://img.shields.io/badge/Gemini_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black)
+
+## ✨ Features
+
+- 🛍️ Modern and responsive e-commerce storefront
+- 🔍 Product browsing and product search
+- 🏷️ Product categories and product details
+- 🛒 Shopping cart and quantity management
+- 👤 Customer registration, login, and authentication
+- 📦 Order placement and order history
+- 🤖 AI-powered shopping assistant using Gemini AI
+- 🎯 Personalized shopping assistance
+- 🔐 Secure authentication and role-based access
+- 👨‍💼 Separate customer and administrator portals
+- 📊 Admin dashboard and store management
+- 📋 Product and order management
+- ☁️ Cloud database and image storage support
+- 🚀 Cloud deployment and production API support
+
+🔗 **Repository:** https://github.com/Vinay9686803463/ShopGenius-AI
+
+🌐 **Live Demo:** [Open ShopGenius AI](https://shop-genius-ai-nu.vercel.app/)
+
+⚙️ **Backend API:** https://shopgenius-ai-1.onrender.com/api/health
+
 ## 📊 GitHub
 
 <p align="center">
