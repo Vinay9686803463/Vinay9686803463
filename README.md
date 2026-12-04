@@ -255,7 +255,7 @@ I enjoy building projects, learning new technologies, and exploring software dev
 
 🌐 **Live Demo:** [Open ShopGenius AI](https://shop-genius-ai-nu.vercel.app/)
 
-⚙️ **Backend API:** https://shopgenius-ai-1.onrender.com/api/health
+⚙️ **Backend API:** https://shop-genius-ai-bkce.vercel.app/
 
 ## 📊 GitHub
 
