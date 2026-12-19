@@ -183,7 +183,7 @@ I enjoy building projects, learning new technologies, and exploring software dev
 
 ---
 
-# 🚀 QueueLess
+### 🚀 QueueLess
 
 > A smart digital queue and appointment management platform that helps businesses manage customer appointments, waiting lists, and real-time queue activity while allowing customers to book appointments and track their queue status online.
 
@@ -219,7 +219,7 @@ I enjoy building projects, learning new technologies, and exploring software dev
 
 ---
 
-# 🛍️ ShopGenius AI
+### 🛍️ ShopGenius AI
 
 > An AI-powered e-commerce platform that provides a smart and seamless online shopping experience, allowing customers to explore products, manage their carts, place orders, and get personalized shopping assistance while administrators manage products, orders, and store activities.
 
@@ -257,7 +257,7 @@ I enjoy building projects, learning new technologies, and exploring software dev
 
 ---
 
-# 🎟️ Eventify — Event Management & Ticket Booking
+### 🎟️ Eventify — Event Management & Ticket Booking
 
 > A modern full-stack event management platform that allows users to discover events, book tickets, and access QR-based passes. Organizers can create and manage events, scan tickets, and track attendance, while administrators manage the entire platform through a dedicated dashboard.
 
