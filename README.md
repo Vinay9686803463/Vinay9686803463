@@ -255,6 +255,62 @@ I enjoy building projects, learning new technologies, and exploring software dev
 
 ⚙️ **Backend API:** https://shop-genius-ai-bkce.vercel.app/
 
+---
+
+# 🎟️ Eventify — Event Management & Ticket Booking
+
+> A modern full-stack event management platform that allows users to discover events, book tickets, and access QR-based passes. Organizers can create and manage events, scan tickets, and track attendance, while administrators manage the entire platform through a dedicated dashboard.
+
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#)
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](#)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](#)
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](#)
+[![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](#)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](#)
+[![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=neon&logoColor=black)](#)
+[![Redis](https://img.shields.io/badge/Upstash%20Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)](#)
+[![Resend](https://img.shields.io/badge/Resend-000000?style=for-the-badge&logo=resend&logoColor=white)](#)
+[![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](#)
+
+## ✨ Features
+
+- 🎨 Modern and responsive event discovery platform
+- 🔍 Event browsing, search, and advanced filters
+- 🏷️ Event categories and detailed event pages
+- 🎫 Ticket selection and booking management
+- 💳 Simulated payment and checkout system
+- 👤 User registration, login, and authentication
+- 🔐 JWT-based secure authentication
+- 📧 Email verification and password reset
+- 🖥️ Separate attendee, organizer, and admin dashboards
+- 🎤 Event creation, publishing, and management
+- 🎟️ Ticket pricing and inventory management
+- 📱 QR code ticket generation and downloads
+- 📷 Camera-based QR ticket scanning
+- ✅ Secure attendance verification and duplicate check-in prevention
+- ❤️ Favorite events and saved collections
+- 🔔 Real-time request-based notification updates
+- 📊 Event analytics and attendance reports
+- 🛡️ Role-based access control
+- ⚡ Distributed rate limiting using Upstash Redis
+- ☁️ Neon PostgreSQL cloud database
+- 📬 Transactional email delivery with Resend
+- 🌙 Dark and light themes
+- 📱 Mobile-friendly responsive design
+- 🚀 Frontend and backend deployment on Vercel
+- 🧪 Automated testing and GitHub Actions CI
+
+## 🔗 Project Links
+
+- 📂 **Repository:** https://github.com/Vinay9686803463/Eventify
+- 🌐 **Live Demo:** https://eventify-n3lf-sable.vercel.app/
+- ⚙️ **Backend API:** https://eventify-sandy-alpha.vercel.app/
+- 📖 **API Documentation:** https://eventify-sandy-alpha.vercel.app/docs
+- 💚 **API Health:** https://eventify-sandy-alpha.vercel.app/api/v1/health
+- 🧪 **CI/CD:** https://github.com/Vinay9686803463/Eventify/actions
+
+---
+
 ## 📊 GitHub
 
 <p align="center">
